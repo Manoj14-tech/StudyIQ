@@ -1,0 +1,38 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Sensitive credentials
+secrets.php
+credentials.php
+
+# Composer dependencies
+vendor/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# Windows and system files
+Thumbs.db
+.DS_Store
+
+# User uploaded files
+uploads/**
+!uploads/.htaccess
+!uploads/.gitkeep
+
+# Cache
+.cache/
+__pycache__/
+# Local PHP configuration
+/php/api_config.php
+/php/config.php
+/php/email_config.php
+
+# Local PHP configuration
+/php/api_config.php
+/php/config.php
+/php/email_config.php
