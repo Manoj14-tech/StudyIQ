@@ -114,7 +114,7 @@ Developed by:
 
 **Manoj Kumar G**
 
-Bachelor of Computer Applications (BCA)
+Maaster of Computer Applications (MCA)
 
 ---
 
